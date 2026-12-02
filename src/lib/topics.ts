@@ -1345,6 +1345,77 @@ export const TOPICS: Topic[] = [
     ],
     relatedGuide: { href: "/probleme/dependente", label: "Ghid general despre dependențe" },
   },
+  {
+    slug: "familie",
+    title: "Psihoterapie de familie: când are sens și cum se desfășoară",
+    shortTitle: "Familie",
+    eyebrow: "Ghid pentru familie",
+    description:
+      "Psihoterapie de familie și consiliere pentru părinți, copii și cuplu: când are sens, cum decurg ședințele și cum se lucrează cu conflictele.",
+    intro:
+      "Problemele unui membru al familiei se simt în toată familia. Uneori este nevoie de un spațiu comun în care să vorbiți despre conflicte, limite, roluri și nevoi, fără vină și fără judecată.",
+    specialtySlugs: ["psihoterapie-de-familie", "psihoterapie-sistemica", "consiliere-cuplu"],
+    sections: [
+      {
+        heading: "Ce este psihoterapia de familie",
+        paragraphs: [
+          "Psihoterapia de familie privește familia ca un sistem de relații. Nu caută un vinovat, ci înțelege tiparele care se repetă: cine vorbește, cine tace, cum apar conflictele, cum se iau deciziile și cum se exprimă afecțiunea.",
+          "Poate include părinți, copii, cuplul sau mai mulți membri ai familiei. Nu este aceeași cu terapia de cuplu, deși se suprapune atunci când cuplul este părinte.",
+        ],
+      },
+      {
+        heading: "Când are sens",
+        paragraphs: [
+          "Conflictele repetate, dificultățile de comunicare, schimbările de viață, problemele copilului, divorțul, boala sau pierderea pot aduce familia în terapie. Uneori un singur membru cere ajutor, dar înțelegerea contextului familial ajută.",
+        ],
+        bullets: [
+          "certuri repetate între părinți sau între părinți și copii;",
+          "comunicare blocată și tăcere;",
+          "dificultăți de adaptare după divorț, mutare sau pierdere;",
+          "comportamente ale copilului care afectează familia;",
+          "diferențe de parenting și limite inconsistente.",
+        ],
+      },
+      {
+        heading: "Cum decurg ședințele",
+        paragraphs: [
+          "Prima discuție stabilește cine participă, care este obiectivul și ce reguli sunt necesare. Terapeutul poate propune ședințe cu toată familia, cu părinții sau individual, în funcție de nevoi.",
+          "Scopul nu este să forțeze o reconciliere, ci să clarifice ce se întâmplă și să sprijine decizii mai sănătoase. Confidențialitatea și limitele se explică de la început.",
+        ],
+      },
+      {
+        heading: "Copiii și siguranța",
+        paragraphs: [
+          "Copiii au nevoie să fie ascultați, fără să fie puși să aleagă între părinți. Dacă există violență, control coercitiv sau risc, siguranța primează și terapia de familie nu înlocuiește intervenția de protecție.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "conflictele afectează viața de zi cu zi;",
+      "comunicarea a devenit tăcere sau atac;",
+      "copilul suferă din cauza tensiunilor;",
+      "o schimbare importantă a destabilizat familia;",
+      "simțiți că repetați aceleași tipare.",
+    ],
+    faq: [
+      {
+        question: "Trebuie să vină toată familia?",
+        answer:
+          "Nu obligatoriu. Se stabilește împreună cine participă la fiecare etapă, în funcție de obiectiv.",
+      },
+      {
+        question: "Care este diferența față de terapia de cuplu?",
+        answer:
+          "Terapia de cuplu lucrează cu relația dintre parteneri. Terapia de familie poate include copiii și alte relații din familie.",
+      },
+      {
+        question: "Când nu este potrivită?",
+        answer:
+          "În prezența violenței sau a unui risc imediat, prioritatea este siguranța, nu ședința comună.",
+      },
+    ],
+    relatedGuide: { href: "/probleme/terapie-de-cuplu", label: "Terapie de cuplu" },
+  },
 ];
 
 export function getTopic(slug: string): Topic | null {

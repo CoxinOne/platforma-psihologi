@@ -17,9 +17,9 @@ import { PsychologistCard } from "@/components/psychologist-card";
 import { buttonClasses, Card, EmptyState, SectionHeading } from "@/components/ui";
 
 export const metadata: Metadata = {
-  title: "Psihologi în România — profiluri și mesagerie privată",
+  title: "Psihologi pentru familie în Pitești și Argeș | Platformă Psihologi",
   description:
-    "Găsește un psiholog potrivit, citește profiluri profesionale aprobate și trimite un mesaj privat. Tariful se discută direct, în funcție de complexitate.",
+    "Găsește un psiholog pentru familie, cuplu, copii sau adult. Profiluri profesionale aprobate, specializări, orașe și mesagerie privată directă.",
   alternates: { canonical: "/" },
 };
 
@@ -66,8 +66,14 @@ export default async function HomePage() {
   ]);
 
   const featured = psychologists.slice(0, 12);
+  const familySpecialty = specialties.find((specialty) => specialty.slug === "psihoterapie-de-familie");
   const topSpecialties = specialties.filter((specialty) => specialty.psychologist_count > 0).slice(0, 6);
-  const displayedSpecialties = topSpecialties.length > 0 ? topSpecialties : specialties.slice(0, 6);
+  const displayedSpecialties = [
+    familySpecialty,
+    ...topSpecialties.filter((specialty) => specialty.slug !== "psihoterapie-de-familie"),
+  ]
+    .filter((specialty): specialty is NonNullable<typeof specialty> => Boolean(specialty))
+    .slice(0, 6);
   const cities = Array.from(
     new Map(
       psychologists
@@ -83,16 +89,16 @@ export default async function HomePage() {
           <div>
             <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-brand-line bg-surface/80 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand">
               <span className="h-1.5 w-1.5 rounded-full bg-terracotta" aria-hidden="true" />
-              Psihologi din România
+              Psihologi pentru familie
             </p>
             <h1 className="text-4xl font-semibold leading-[1.08] text-ink sm:text-5xl lg:text-[3.6rem]">
-              Sprijin psihologic,
+              Psihologi pentru familie,
               <br />
-              găsit cu claritate.
+              cu claritate.
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-              Profiluri profesionale și mesagerie privată într-un singur loc. Fără recenzii
-              inventate, fără promisiuni de vindecare și fără date clinice stocate aici.
+              Profiluri profesionale pentru familie, cuplu, copii și adulți, într-un singur loc.
+              Fără recenzii inventate, fără promisiuni de vindecare și fără date clinice stocate aici.
             </p>
             <div className="mt-8">
               <Link href="/psihologi" className={buttonClasses("primary", "lg")}>
@@ -156,6 +162,34 @@ export default async function HomePage() {
             </Card>
           ))}
         </div>
+      </section>
+
+      <section aria-labelledby="familie" className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+        <Card className="border-brand-line bg-[#f4efe5] p-6 sm:p-8">
+          <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand">
+                Psihoterapie de familie
+              </p>
+              <h2 id="familie" className="mt-2 font-display text-3xl font-semibold leading-tight text-ink">
+                Când problemele unui membru se simt în toată familia
+              </h2>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
+                Consiliere pentru cuplu, părinți și copii, conflicte repetate, divorț, schimbări de
+                viață și relații părinte-copil. Specialiștii lucrează cu familia ca întreg, fără a
+                căuta un vinovat.
+              </p>
+            </div>
+            <div className="flex flex-col gap-2 sm:flex-row lg:flex-col">
+              <Link href="/specializari/psihoterapie-de-familie" className={buttonClasses("primary", "md")}>
+                Psihologi pentru familie
+              </Link>
+              <Link href="/probleme/familie" className={buttonClasses("secondary", "md")}>
+                Citește ghidul despre familie
+              </Link>
+            </div>
+          </div>
+        </Card>
       </section>
 
       <section aria-labelledby="psihologi" className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
