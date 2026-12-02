@@ -1,6 +1,7 @@
 import "server-only";
 import { listPublicPsychologists, listSpecialties } from "@/lib/data/public";
 import { getCitySpecialtyCombos, getDirectoryCities } from "@/lib/directory";
+import { TOPICS } from "@/lib/topics";
 import { publicEnv } from "@/lib/public-env";
 import type { PublicPsychologist } from "@/lib/types";
 
@@ -106,9 +107,7 @@ const GUIDE_PATHS = [
   "/resurse/cand-mergi-la-psiholog",
   "/resurse/de-la-co-reglare-la-autoreglare",
   "/probleme",
-  "/probleme/anxietate",
-  "/probleme/dependente",
-  "/probleme/terapie-de-cuplu",
+  ...TOPICS.map((topic) => `/probleme/${topic.slug}`),
 ];
 
 const STATIC_PATHS = [

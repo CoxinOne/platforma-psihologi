@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { listPublicPsychologists, getSpecialtyBySlug } from "@/lib/data/public";
 import { getCitiesForSpecialty } from "@/lib/directory";
+import { getTopicForSpecialty } from "@/lib/topics";
 import { absoluteUrl, pageOpenGraph } from "@/lib/seo";
 import { publicEnv } from "@/lib/public-env";
 import { JsonLd } from "@/components/json-ld";
@@ -45,6 +46,7 @@ export default async function SpecialtyDetailPage({
   const cities = getCitiesForSpecialty(psychologists, slug).sort((a, b) =>
     a.name.localeCompare(b.name, "ro"),
   );
+  const topic = getTopicForSpecialty(slug);
 
   const baseUrl = publicEnv.siteUrl.replace(/\/$/, "");
   const pageUrl = absoluteUrl(`/specializari/${specialty.slug}`);
@@ -116,6 +118,21 @@ export default async function SpecialtyDetailPage({
           "Profiluri aprobate pentru această specializare, cu date profesionale verificate."
         }
       />
+
+      {topic ? (
+        <Card className="mt-6 flex flex-wrap items-center justify-between gap-4 border-brand-line bg-brand-soft/40 p-5">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand">Ghid util</p>
+            <p className="mt-1 font-semibold text-ink">{topic.title}</p>
+          </div>
+          <Link
+            href={`/probleme/${topic.slug}`}
+            className="shrink-0 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-cream hover:bg-brand-strong"
+          >
+            Citește ghidul
+          </Link>
+        </Card>
+      ) : null}
 
       <p className="mt-6 text-sm text-muted">
         {psychologists.length === 0
