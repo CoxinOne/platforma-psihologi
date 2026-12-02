@@ -105,6 +105,10 @@ const GUIDE_PATHS = [
   "/resurse/terapie-de-cuplu",
   "/resurse/cand-mergi-la-psiholog",
   "/resurse/de-la-co-reglare-la-autoreglare",
+  "/probleme",
+  "/probleme/anxietate",
+  "/probleme/dependente",
+  "/probleme/terapie-de-cuplu",
 ];
 
 const STATIC_PATHS = [

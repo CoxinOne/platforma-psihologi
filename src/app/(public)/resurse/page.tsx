@@ -4,6 +4,7 @@ import { absoluteUrl, pageOpenGraph } from "@/lib/seo";
 import { publicEnv } from "@/lib/public-env";
 import { JsonLd } from "@/components/json-ld";
 import { Card, PageHeader } from "@/components/ui";
+import { TOPICS } from "@/lib/topics";
 
 export const metadata: Metadata = {
   title: "Resurse pentru alegerea unui psiholog — ghiduri practice",
@@ -120,6 +121,37 @@ export default function ResourcesPage() {
           </Card>
         ))}
       </div>
+
+      <section className="mt-10" aria-labelledby="probleme-frecvente">
+        <h2 id="probleme-frecvente" className="text-2xl font-semibold text-ink">
+          Ghiduri pe probleme
+        </h2>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">
+          Explicații clare despre anxietate, dependențe și terapie de cuplu, cu linkuri către
+          psihologii potriviți.
+        </p>
+        <div className="mt-5 grid gap-4 md:grid-cols-3">
+          {TOPICS.map((topic) => (
+            <Card key={topic.slug} className="flex h-full flex-col p-5">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand">
+                {topic.eyebrow}
+              </p>
+              <h3 className="mt-2 text-xl font-semibold text-ink">
+                <Link href={`/probleme/${topic.slug}`} className="hover:text-brand">
+                  {topic.shortTitle}
+                </Link>
+              </h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{topic.description}</p>
+              <Link
+                href={`/probleme/${topic.slug}`}
+                className="mt-4 text-sm font-semibold text-brand underline underline-offset-4"
+              >
+                Citește ghidul
+              </Link>
+            </Card>
+          ))}
+        </div>
+      </section>
 
       <section className="mt-10" aria-labelledby="lucrari-specialisti">
         <h2 id="lucrari-specialisti" className="text-2xl font-semibold text-ink">

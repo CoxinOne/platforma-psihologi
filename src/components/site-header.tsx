@@ -16,6 +16,7 @@ const NAV_ITEMS = [
   { href: "/psihologi", label: "Psihologi" },
   { href: "/cauta", label: "Caută" },
   { href: "/specializari", label: "Specializări" },
+  { href: "/probleme", label: "Probleme" },
   { href: "/cabinete", label: "Cabinete" },
   { href: "/despre", label: "Despre" },
   { href: "/contact", label: "Contact" },

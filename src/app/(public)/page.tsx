@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { listPublicPsychologists, listSpecialties } from "@/lib/data/public";
 import { slugify } from "@/lib/utils";
+import { TOPICS } from "@/lib/topics";
 import { PsychologistCard } from "@/components/psychologist-card";
 import { buttonClasses, Card, EmptyState, SectionHeading } from "@/components/ui";
 
@@ -323,6 +324,40 @@ export default async function HomePage() {
               Citește ghidul
             </Link>
           </Card>
+        </div>
+      </section>
+
+      <section aria-labelledby="probleme" className="mx-auto max-w-6xl px-4 pb-4 sm:px-6">
+        <SectionHeading
+          eyebrow="Probleme frecvente"
+          title="Anxietate, dependențe, terapie de cuplu"
+          description="Ghiduri clare despre ce se întâmplă, când merită să ceri ajutor și cum poate ajuta terapia."
+        />
+        <div className="mt-8 grid gap-5 md:grid-cols-3">
+          {TOPICS.map((topic) => (
+            <Card key={topic.slug} className="flex h-full flex-col">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand">
+                {topic.eyebrow}
+              </p>
+              <h3 className="mt-2 text-xl font-semibold text-ink">
+                <Link href={`/probleme/${topic.slug}`} className="hover:text-brand">
+                  {topic.shortTitle}
+                </Link>
+              </h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{topic.description}</p>
+              <Link
+                href={`/probleme/${topic.slug}`}
+                className="mt-4 text-sm font-semibold text-brand underline underline-offset-4"
+              >
+                Citește ghidul
+              </Link>
+            </Card>
+          ))}
+        </div>
+        <div className="mt-6">
+          <Link href="/probleme" className="text-sm font-semibold text-brand underline underline-offset-4">
+            Toate ghidurile pe probleme
+          </Link>
         </div>
       </section>
 
