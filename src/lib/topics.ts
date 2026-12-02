@@ -710,6 +710,641 @@ export const TOPICS: Topic[] = [
     ],
     relatedGuide: { href: "/resurse/cum-alegi-un-psiholog", label: "Cum alegi un psiholog" },
   },
+  {
+    slug: "burnout",
+    title: "Burnout: epuizarea de la muncă și cum poți ieși din ea",
+    shortTitle: "Burnout",
+    eyebrow: "Ghid despre epuizare",
+    description:
+      "Burnout sau epuizare profesională: semne, diferența față de oboseală, cauze, prevenție și cum poate ajuta terapia.",
+    intro:
+      "Burnout-ul nu este doar „oboseală”. Este o stare de epuizare care apare după o perioadă lungă de stres la muncă, când resursele nu mai acoperă cerințele. Nu se rezolvă doar cu un weekend liber.",
+    specialtySlugs: ["psihologia-muncii-organizationala", "anxietate", "depresie"],
+    sections: [
+      {
+        heading: "Ce este burnout-ul",
+        paragraphs: [
+          "Burnout-ul este asociat cu epuizare emoțională, detașare față de muncă și scăderea sentimentului de competență. Apare în contexte de suprasolicitare prelungită, nu pentru că persoana ar fi slabă sau lipsită de motivație.",
+          "Nu este același lucru cu depresia, deși se pot suprapune. Un specialist evaluează contextul, simptomele și funcționarea înainte de a propune un plan.",
+        ],
+      },
+      {
+        heading: "Semne frecvente",
+        paragraphs: [
+          "Oboseala nu trece după somn, dimineața devine greu de început, apar iritabilitate, dificultăți de concentrare, lipsă de sens și retragere. Pot apărea și simptome fizice: dureri, tensiune, tulburări de somn.",
+        ],
+        bullets: [
+          "epuizare care persistă după concediu;",
+          "detașare, cinism sau pierderea sensului;",
+          "scăderea performanței fără o cauză clară;",
+          "iritabilitate, anxietate, somn prost;",
+          "evitarea sarcinilor și a colegilor.",
+        ],
+      },
+      {
+        heading: "Cum ajută terapia",
+        paragraphs: [
+          "Terapia poate ajuta la clarificarea limitelor, la gestionarea stresului, la identificarea surselor de suprasolicitare și la decizii realiste despre muncă. Se poate lucra și cu gândurile de tipul „trebuie să fac totul” sau cu teama de a cere ajutor.",
+          "Uneori este nevoie și de o discuție la locul de muncă, de o pauză sau de sprijin medical. Terapia nu rezolvă singură un mediu toxic, dar poate ajuta să reacționezi mai clar.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "epuizarea persistă săptămâni sau luni;",
+      "somnul, concentrarea și sănătatea sunt afectate;",
+      "simți că nu mai ai resurse pentru muncă;",
+      "apar anxietate, iritabilitate sau retragere;",
+      "te gândești să renunți fără să poți evalua opțiunile.",
+    ],
+    faq: [
+      {
+        question: "Burnout-ul este o boală?",
+        answer:
+          "Este o stare de epuizare legată de stresul profesional, nu o simplă boală infecțioasă. Poate afecta sănătatea și necesită evaluare.",
+      },
+      {
+        question: "Trebuie să schimb jobul?",
+        answer:
+          "Nu automat. Uneori sunt suficiente limite și schimbări de organizare; alteori este nevoie de o schimbare mai mare. Decizia se ia după evaluare.",
+      },
+      {
+        question: "Cât durează recuperarea?",
+        answer:
+          "Depinde de severitate și de context. Poate dura săptămâni sau luni; presiunea de a „reveni imediat” poate încetini procesul.",
+      },
+    ],
+    relatedGuide: { href: "/resurse/cand-mergi-la-psiholog", label: "Când să mergi la psiholog" },
+  },
+  {
+    slug: "doliu",
+    title: "Doliu: pierderea, durerea și când ai nevoie de sprijin",
+    shortTitle: "Doliu",
+    eyebrow: "Ghid despre doliu",
+    description:
+      "Doliu după pierderea unei persoane dragi: reacții normale, diferențe între doliu și depresie, când ceri ajutor și cum poate ajuta terapia.",
+    intro:
+      "Doliul nu are un calendar fix. Durerea, furia, vinovăția, amorțeala și dorul pot veni în valuri. Nu există o modalitate „corectă” de a trăi o pierdere, dar există momente în care sprijinul specializat ajută.",
+    specialtySlugs: ["psihotraumatologie", "depresie", "psihologie-clinica"],
+    sections: [
+      {
+        heading: "Ce este doliul",
+        paragraphs: [
+          "Doliul este răspunsul la o pierdere semnificativă: moartea unei persoane dragi, o separare, pierderea sănătății sau a unui proiect de viață. Include reacții emoționale, cognitive, fizice și sociale.",
+          "Nu toată lumea plânge și nu toată lumea trece prin aceleași etape. Cultural, familia și credințele influențează felul în care este trăit doliul.",
+        ],
+      },
+      {
+        heading: "Reacții frecvente",
+        paragraphs: [
+          "Pot apărea tristețe profundă, dor, furie, vinovăție, confuzie, probleme de somn și senzația de prezență a persoanei pierdute. Este normal ca intensitatea să fluctueze.",
+        ],
+        bullets: [
+          "valuri de durere declanșate de amintiri;",
+          "vinovăție pentru lucruri nespuse;",
+          "retragere sau nevoia de a vorbi despre persoana pierdută;",
+          "dificultăți de concentrare și somn;",
+          "pierderea sensului sau a credinței.",
+        ],
+      },
+      {
+        heading: "Când ai nevoie de ajutor",
+        paragraphs: [
+          "Dacă durerea rămâne blocată luni întregi, dacă nu poți funcționa, dacă apare depresie severă sau gânduri de moarte, este important să ceri ajutor. De asemenea, dacă pierderea a fost traumatică, intervenția timpurie poate ajuta.",
+          "Un psiholog nu îți spune cum să simți și nu grăbește doliul. Oferă un spațiu în care durerea poate fi înțeleasă și integrată.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "doliul afectează somnul, munca și relațiile luni întregi;",
+      "apar gânduri de autoagresiune sau de moarte;",
+      "te simți blocat, fără să poți plânge sau vorbi;",
+      "pierderea a fost bruscă sau traumatică;",
+      "simți că nu mai găsești sens.",
+    ],
+    faq: [
+      {
+        question: "Cât durează doliul?",
+        answer:
+          "Nu există o durată fixă. Intensitatea scade de obicei în timp, dar pot exista reveniri la date importante.",
+      },
+      {
+        question: "Doliul este depresie?",
+        answer:
+          "Nu întotdeauna. Doliul și depresia se pot suprapune, iar un specialist poate face diferența.",
+      },
+      {
+        question: "Trebuie să uit persoana?",
+        answer:
+          "Nu. Scopul nu este uitarea, ci găsirea unei forme de a trăi cu amintirea și cu pierderea.",
+      },
+    ],
+    relatedGuide: { href: "/resurse/cand-mergi-la-psiholog", label: "Când să mergi la psiholog" },
+  },
+  {
+    slug: "insomnie",
+    title: "Insomnie: când somnul nu mai vine și ce poți face",
+    shortTitle: "Insomnie",
+    eyebrow: "Ghid despre somn",
+    description:
+      "Insomnie: dificultăți de adormire, treziri nocturne, cauze frecvente, igienă a somnului și când merită o evaluare psihologică sau medicală.",
+    intro:
+      "Somnul prost nu este doar o inconveniență. Dacă se repetă, afectează atenția, starea emoțională și sănătatea. Uneori cauza este medicală, alteori este legată de stres, anxietate sau obiceiuri.",
+    specialtySlugs: ["anxietate", "depresie", "psihologie-clinica"],
+    sections: [
+      {
+        heading: "Ce este insomnia",
+        paragraphs: [
+          "Insomnia înseamnă dificultate de a adormi, de a rămâne adormit sau treziri foarte devreme, cu consecințe ziua următoare. Poate fi ocazională sau cronică.",
+          "Nu toți oamenii au nevoie de aceleași ore de somn. Important este cum te simți și cum funcționezi, nu doar numărul de ore.",
+        ],
+      },
+      {
+        heading: "Cauze frecvente",
+        paragraphs: [
+          "Stresul, anxietatea, depresia, durerea, cafeina, alcoolul, ecranele seara și programul neregulat pot contribui. Uneori există apnee de somn sau alte probleme medicale care necesită evaluare.",
+        ],
+        bullets: [
+          "adormire grea din cauza gândurilor;",
+          "treziri nocturne urmate de dificultăți de readormire;",
+          "somn agitat și oboseală dimineața;",
+          "nevoia de somn în timpul zilei;",
+          "sforăit sau pauze respiratorii — necesită evaluare medicală.",
+        ],
+      },
+      {
+        heading: "Ce poți face",
+        paragraphs: [
+          "Menține un program regulat, limitează cafeina după-amiaza, redu ecranele seara și nu transforma patul într-un loc de lucru. Nu sta în pat ore întregi încercând să adormi; ridică-te și revino când ți-e somn.",
+          "Terapia cognitiv-comportamentală pentru insomnie (CBT-I) este o abordare cu dovezi bune. Uneori este nevoie de evaluare medicală pentru alte cauze.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "insomnia durează peste 3 săptămâni;",
+      "oboseala afectează munca, școala sau siguranța;",
+      "apar anxietate, depresie sau iritabilitate;",
+      "sforăit puternic sau pauze respiratorii;",
+      "somnul nu se îmbunătățește după schimbarea rutinei.",
+    ],
+    faq: [
+      {
+        question: "Pot lua somnifere?",
+        answer:
+          "Doar la recomandarea medicului. Unele somnifere creează dependență și nu rezolvă cauza.",
+      },
+      {
+        question: "Cafeaua afectează somnul?",
+        answer:
+          "Da, la multe persoane. Cafeina poate rămâne în organism ore bune; limitează consumul după-amiaza.",
+      },
+      {
+        question: "Când merg la medic?",
+        answer:
+          "Dacă insomnia este severă, de lungă durată sau există simptome precum sforăit cu pauze respiratorii, mergi la medic.",
+      },
+    ],
+    relatedGuide: { href: "/resurse/cand-mergi-la-psiholog", label: "Când să mergi la psiholog" },
+  },
+  {
+    slug: "furie",
+    title: "Furia: cum o înțelegi și cum o gestionezi fără să rănești",
+    shortTitle: "Furie",
+    eyebrow: "Ghid despre furie",
+    description:
+      "Furie și iritabilitate: de ce apare, cum recunoști declanșatorii, tehnici de reglare și când furia devine o problemă care merită ajutor.",
+    intro:
+      "Furia nu este o emoție „rea”. Este un semnal că ceva important pentru tine a fost încălcat. Problema apare când reacția depășește situația, când rănește relațiile sau când nu mai poți controla impulsul.",
+    specialtySlugs: ["psihoterapie-cognitiv-comportamentala", "psihologie-clinica"],
+    sections: [
+      {
+        heading: "Ce se întâmplă în furie",
+        paragraphs: [
+          "Furia activează organismul: mușchii se tensionează, respirația se accelerează, gândurile devin rigide. În acel moment, partea rațională a creierului are mai puțin control.",
+          "Furia poate ascunde frică, rușine, durere sau senzația de nedreptate. De aceea, doar „calmează-te” nu ajută.",
+        ],
+      },
+      {
+        heading: "Declanșatori și tipare",
+        paragraphs: [
+          "Observă situațiile care apar frecvent: lipsa de respect, nedreptatea, oboseala, foamea, aglomerația, conflictele nerezolvate. Uneori furia este învățată ca singurul mod de a fi auzit.",
+        ],
+        bullets: [
+          "izbucniri urmate de vinovăție;",
+          "conflicte repetate pentru lucruri mici;",
+          "tensiune fizică înainte de reacție;",
+          "dificultate de a asculta alt punct de vedere;",
+          "consecințe la muncă sau în relații.",
+        ],
+      },
+      {
+        heading: "Cum lucrezi cu furia",
+        paragraphs: [
+          "Primul pas este să observi semnele timpurii și să faci o pauză înainte de reacție. Respirația lentă, mișcarea, ieșirea din situație și amânarea deciziei pot reduce intensitatea.",
+          "În terapie se lucrează cu gândurile care alimentează furia, cu limitele personale, cu comunicarea și cu repararea relației după conflict.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "furie frecventă sau disproporționată;",
+      "agresivitate verbală sau fizică;",
+      "relații afectate din cauza izbucnirilor;",
+      "vinovăție și rușine după conflicte;",
+      "furie legată de traumă sau consum.",
+    ],
+    faq: [
+      {
+        question: "Furia se poate controla?",
+        answer:
+          "Nu întotdeauna imediat, dar se poate învăța să o observi și să alegi reacția. Terapia ajută la dezvoltarea acestor abilități.",
+      },
+      {
+        question: "Este furia o boală?",
+        answer:
+          "Nu în sine. Furia este o emoție normală; devine problematică prin intensitate, frecvență și consecințe.",
+      },
+      {
+        question: "Când este urgență?",
+        answer:
+          "Dacă există risc de a răni pe cineva sau pe tine, cere ajutor imediat la 112.",
+      },
+    ],
+    relatedGuide: { href: "/resurse/cand-mergi-la-psiholog", label: "Când să mergi la psiholog" },
+  },
+  {
+    slug: "stima-de-sine",
+    title: "Stima de sine: de ce te simți „niciodată suficient”",
+    shortTitle: "Stima de sine",
+    eyebrow: "Ghid despre încredere",
+    description:
+      "Stimă de sine și încredere în sine: de unde apar, cum se manifestă, cum se lucrează în terapie și când autocritica devine o problemă.",
+    intro:
+      "Stima de sine nu este despre a te crede perfect. Este despre a te raporta la tine cu respect, chiar și când greșești. Când autocritica devine constantă, viața devine mai grea.",
+    specialtySlugs: ["dezvoltare-personala", "psihologie-clinica"],
+    sections: [
+      {
+        heading: "Ce este stima de sine",
+        paragraphs: [
+          "Stima de sine este evaluarea globală pe care o faci despre propria valoare. Se formează din experiențe, feedback, relații și comparații. Nu este fixă și nu se schimbă doar prin afirmații pozitive.",
+          "Poți avea încredere în unele domenii și nesiguranță în altele. Stima de sine globală și autoeficacitatea sunt concepte diferite.",
+        ],
+      },
+      {
+        heading: "Semne frecvente",
+        paragraphs: [
+          "Autocritica severă, frica de a greși, comparațiile, perfecționismul, dificultatea de a spune „nu” și nevoia constantă de validare pot indica o relație dură cu tine.",
+        ],
+        bullets: [
+          "te simți vinovat când te odihnești;",
+          "eviți lucruri de teamă că nu ești suficient;",
+          "accepti tratamente nedrepte pentru a evita conflictul;",
+          "succesele nu schimbă impresia că „nu ești bun”;",
+          "autocritica te paralizează.",
+        ],
+      },
+      {
+        heading: "Cum se lucrează",
+        paragraphs: [
+          "Terapia ajută la identificarea originii critici interioare, la diferențierea dintre fapt și interpretare și la construirea unor standarde realiste. Nu înlocuiește responsabilitatea cu „orice fac e bine”, ci cu o evaluare mai corectă.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "autocritica îți afectează zilnic starea;",
+      "eviți oportunități din frică;",
+      "relațiile suferă din cauza nevoii de validare;",
+      "perfecționismul te epuizează;",
+      "apare anxietate sau depresie.",
+    ],
+    faq: [
+      {
+        question: "Stima de sine se poate crește?",
+        answer:
+          "Da, prin experiențe corective, terapie și schimbarea modului în care te raportezi la greșeli.",
+      },
+      {
+        question: "Afirmațiile pozitive ajută?",
+        answer:
+          "Pot ajuta marginal, dar nu înlocuiesc lucrul cu originea criticii și cu comportamentele concrete.",
+      },
+      {
+        question: "Când este vorba de depresie?",
+        answer:
+          "Când lipsa de valoare este însoțită de tristețe persistentă, pierderea interesului și alte simptome. Un specialist poate evalua.",
+      },
+    ],
+    relatedGuide: { href: "/resurse/cum-alegi-un-psiholog", label: "Cum alegi un psiholog" },
+  },
+  {
+    slug: "tulburari-alimentare",
+    title: "Tulburări alimentare: când relația cu mâncarea devine o problemă",
+    shortTitle: "Tulburări alimentare",
+    eyebrow: "Ghid despre alimentație",
+    description:
+      "Tulburări alimentare: semne, diferențe față de o dietă, riscuri, evaluare și intervenție. Informații educative, fără diagnostice online.",
+    intro:
+      "Relația cu mâncarea și cu propriul corp poate deveni dureroasă. Tulburările alimentare nu sunt o simplă „obsesie pentru dietă” și nu se rezolvă prin voință.",
+    specialtySlugs: ["tulburari-alimentare"],
+    sections: [
+      {
+        heading: "Ce sunt tulburările alimentare",
+        paragraphs: [
+          "Includ tulburări precum anorexia nervoasă, bulimia nervoasă, tulburarea de alimentație compulsivă și alte manifestări. Implică gânduri, emoții și comportamente legate de mâncare, greutate și imagine corporală.",
+          "Nu au o singură cauză și nu arată la fel la toată lumea. Persoanele pot fi de aspecte fizice diferite.",
+        ],
+      },
+      {
+        heading: "Semne care merită atenție",
+        paragraphs: [
+          "Restricții alimentare severe, episoade de supraalimentare, vărsături, exercițiu compulsiv, teama de a câștiga în greutate și izolarea pot fi semne. Uneori există oboseală, amețeală, probleme dentare sau hormonale.",
+        ],
+        bullets: [
+          "gânduri constante despre mâncare și corp;",
+          "pierderea controlului în timpul mesei;",
+          "compensare prin vărsături, laxative sau sport excesiv;",
+          "evitarea meselor sociale;",
+          "ascunderea comportamentului.",
+        ],
+      },
+      {
+        heading: "Evaluare și tratament",
+        paragraphs: [
+          "Evaluarea trebuie făcută de o echipă specializată, uneori cu medic, psiholog și nutriționist. Tratamentul poate include terapie, monitorizare medicală și sprijin pentru familie.",
+          "Tulburările alimentare pot avea complicații medicale grave. Este important să nu întârzii evaluarea dacă există simptome fizice.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "mâncarea ocupă un loc central în gânduri;",
+      "apar restricții, episoade compulsive sau compensări;",
+      "greutatea și starea fizică sunt afectate;",
+      "te izolezi de mesaje sau de oameni;",
+      "există amețeală, leșin sau simptome medicale.",
+    ],
+    faq: [
+      {
+        question: "O dietă strictă este tulburare alimentară?",
+        answer:
+          "Nu automat. Tulburarea alimentară implică suferință, pierderea controlului și consecințe asupra vieții și sănătății.",
+      },
+      {
+        question: "Trebuie să merg la medic?",
+        answer:
+          "Da, este importantă o evaluare medicală, mai ales dacă există pierdere rapidă de greutate, vărsături, amețeală sau alte simptome.",
+      },
+      {
+        question: "Familia poate ajuta?",
+        answer:
+          "Da, prin sprijin, nejudecare și implicare în tratament, cu îndrumare specializată.",
+      },
+    ],
+    relatedGuide: { href: "/resurse/cand-mergi-la-psiholog", label: "Când să mergi la psiholog" },
+  },
+  {
+    slug: "divort",
+    title: "Divorț: decizie, durere și sprijin pentru copii",
+    shortTitle: "Divorț",
+    eyebrow: "Ghid despre divorț",
+    description:
+      "Divorț: cum se ia o decizie dificilă, cum se explică copiilor, ce trebuie evitat și cum poate ajuta terapia individuală sau de cuplu.",
+    intro:
+      "Divorțul nu este un eșec simplu și nici o decizie care se ia într-o singură zi. Este un proces emoțional, juridic și relațional, care are nevoie de claritate și de sprijin.",
+    specialtySlugs: ["expertiza-psihologica-divort", "consiliere-cuplu"],
+    sections: [
+      {
+        heading: "Decizia de divorț",
+        paragraphs: [
+          "Uneori decizia este clară, alteori apare după ani de conflicte. Terapia de cuplu poate ajuta la clarificare, dar nu are ca scop să convingă pe cineva să rămână.",
+          "Dacă există violență, control coercitiv sau risc, prioritatea este siguranța. Divorțul nu trebuie tratat ca o simplă neînțelegere.",
+        ],
+      },
+      {
+        heading: "Copiii",
+        paragraphs: [
+          "Copiii au nevoie de informații simple, adaptate vârstei, despre ce se schimbă și ce rămâne stabil. Au nevoie să știe că nu sunt vinovați și că pot vorbi deschis.",
+          "Conflictele dintre părinți și folosirea copilului ca mesager cresc suferința. Deciziile despre locuință, școală și program se iau cu prioritizarea nevoilor copilului.",
+        ],
+      },
+      {
+        heading: "Cum ajută terapia",
+        paragraphs: [
+          "Terapia individuală ajută la gestionarea durerii, vinovăției și fricii. Terapia de cuplu poate ajuta la comunicare și la decizii mai clare. Consilierea parentală poate sprijini copiii.",
+          "Expertiza psihologică în divorț este un proces separat, realizat la cererea instanței sau a părților, cu metodologie proprie.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "decizia de divorț te copleșește;",
+      "conflictele afectează copiii;",
+      "apare violență sau control;",
+      "nu reușiți să comunicați despre copii;",
+      "simți vinovăție, furie sau teamă constantă.",
+    ],
+    faq: [
+      {
+        question: "Terapia de cuplu decide dacă divorțăm?",
+        answer:
+          "Nu. Terapia ajută la clarificare și comunicare; decizia aparține partenerilor.",
+      },
+      {
+        question: "Cum le spun copiilor?",
+        answer:
+          "Cu cuvinte simple, împreună dacă este posibil, fără detalii despre conflict și cu accent pe ce rămâne stabil.",
+      },
+      {
+        question: "Când este nevoie de expertiză?",
+        answer:
+          "Când instanța sau părțile solicită o evaluare psihologică în contextul divorțului. Nu este o simplă ședință de consiliere.",
+      },
+    ],
+    relatedGuide: { href: "/resurse/terapie-de-cuplu", label: "Terapie de cuplu" },
+  },
+  {
+    slug: "adhd-la-adulti",
+    title: "ADHD la adulți: semne, evaluare și viața de zi cu zi",
+    shortTitle: "ADHD la adulți",
+    eyebrow: "Ghid pentru adulți",
+    description:
+      "ADHD la adulți: semne trecute cu vederea, evaluare, diferențe față de anxietate, sprijin și tratament. Fără diagnostice puse online.",
+    intro:
+      "ADHD nu apare doar la copii. Unii adulți descoperă târziu că dificultățile de atenție, organizare și impulsivitate au o explicație. Evaluarea corectă poate aduce claritate, nu o etichetă.",
+    specialtySlugs: ["psihologie-clinica", "psihopedagogie-speciala"],
+    sections: [
+      {
+        heading: "Semne frecvente la adulți",
+        paragraphs: [
+          "Dificultăți de organizare, amânare, uitare, pierderea obiectelor, impulsivitate, instabilitate în relații și la muncă. Pot exista și hiperfocus, creativitate și energie, dar și epuizare din compensare.",
+        ],
+        bullets: [
+          "proiecte începute și neterminate;",
+          "uitarea programărilor;",
+          "dificultate de a începe sarcini;",
+          "impulsivitate în comunicare;",
+          "anxietate sau stimă de sine scăzută după ani de eșecuri.",
+        ],
+      },
+      {
+        heading: "Evaluarea",
+        paragraphs: [
+          "Evaluarea include istoric dezvoltare, informații despre copilărie, observații și teste. Nu se pune diagnostic pe baza unui chestionar online.",
+          "Anxietatea, depresia, trauma și somnul pot produce simptome asemănătoare. Evaluarea diferențiază și stabilește un plan.",
+        ],
+      },
+      {
+        heading: "Sprijin și tratament",
+        paragraphs: [
+          "Pot ajuta psihoterapia, coaching-ul de organizare, adaptările la muncă și, la unii adulți, tratamentul medicamentos recomandat de medic. Planul se face individual.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "dificultățile afectează munca sau relațiile;",
+      "ai fost etichetat „lipsit de motivație”;",
+      "anxietatea și eșecurile repetitive te copleșesc;",
+      "vrei să înțelegi un tipar din copilărie;",
+      "ai nevoie de adaptări la școală sau muncă.",
+    ],
+    faq: [
+      {
+        question: "ADHD apare doar la copii?",
+        answer:
+          "Nu. Simptomele pot continua la adulți, chiar dacă se manifestă diferit.",
+      },
+      {
+        question: "Se poate diagnostica online?",
+        answer:
+          "Nu. Este nevoie de o evaluare clinică amplă, cu informații din mai multe surse.",
+      },
+      {
+        question: "Medicația este obligatorie?",
+        answer:
+          "Nu. Decizia aparține medicului și se ia după evaluare, în funcție de nevoi.",
+      },
+    ],
+    relatedGuide: { href: "/probleme/adhd-tsa", label: "ADHD și TSA" },
+  },
+  {
+    slug: "parenting-adolescenti",
+    title: "Parenting pentru adolescenți: limite, libertate și comunicare",
+    shortTitle: "Parenting adolescenți",
+    eyebrow: "Ghid pentru părinți",
+    description:
+      "Parenting în adolescență: conflicte, nevoia de autonomie, limite, comunicare și când este nevoie de sprijin psihologic.",
+    intro:
+      "Adolescența nu este doar o perioadă de conflicte. Este o etapă de separare, identitate și testare a limitelor. Părintele are nevoie să rămână aproape fără să controleze tot.",
+    specialtySlugs: ["parenting", "psihologie-copil-adolescent"],
+    sections: [
+      {
+        heading: "Ce se schimbă în adolescență",
+        paragraphs: [
+          "Adolescentul are nevoie de autonomie, apartenență la grup și identitate. Creierul încă se dezvoltă, iar impulsurile și emoțiile pot fi intense.",
+          "Conflictele pot fi semn de dezvoltare, nu doar de lipsă de respect. Modul în care răspunde părintele contează.",
+        ],
+      },
+      {
+        heading: "Limite fără control",
+        paragraphs: [
+          "Limitele clare privind siguranța, școala, ecranele și respectul sunt importante. Ele se stabilesc împreună, cu explicații, nu prin umilire sau pedepse severe.",
+          "Controlul total poate crește secretul și conflictul. Lipsa de limite poate crește riscurile. Echilibrul se construiește.",
+        ],
+      },
+      {
+        heading: "Comunicare",
+        paragraphs: [
+          "Ascultă fără să întrerupi, evită predicile lungi și alege momentele potrivite. Adolescentul are nevoie să simtă că poate vorbi fără să fie judecat.",
+          "Când apar retragere, agresivitate, consum, autoagresiune sau refuz școlar, cere ajutor specializat.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "conflicte zilnice fără rezolvare;",
+      "retragere, izolare sau refuz școlar;",
+      "consum de substanțe sau comportamente riscante;",
+      "autoagresiune sau gânduri de moarte;",
+      "părintele se simte epuizat.",
+    ],
+    faq: [
+      {
+        question: "Adolescentul nu mai vorbește cu mine. Ce fac?",
+        answer:
+          "Încearcă să creezi momente fără presiune, ascultă fără judecată și respectă spațiul. Dacă apare risc, cere ajutor.",
+      },
+      {
+        question: "Cât de strict să fiu?",
+        answer:
+          "Limitele privind siguranța sunt ferme; restul se negociază pe măsură ce adolescentul își asumă responsabilități.",
+      },
+      {
+        question: "Când este nevoie de psiholog?",
+        answer:
+          "Când dificultățile persistă, se agravează sau afectează siguranța, școala sau relațiile.",
+      },
+    ],
+    relatedGuide: { href: "/probleme/parenting", label: "Ghid despre parenting" },
+  },
+  {
+    slug: "dependenta-de-jocuri",
+    title: "Dependența de jocuri de noroc: semne și cum se cere ajutor",
+    shortTitle: "Jocuri de noroc",
+    eyebrow: "Ghid despre dependențe",
+    description:
+      "Dependența de jocuri de noroc: mecanisme, semne, datorii, rușine, când se cere ajutor și cum poate ajuta terapia.",
+    intro:
+      "Dependența de jocuri de noroc nu este despre bani în primul rând. Este despre pierderea controlului, despre emoția jocului și despre ciclul de pierdere și recuperare care poate distruge relații și sănătatea financiară.",
+    specialtySlugs: ["adictii"],
+    sections: [
+      {
+        heading: "Cum apare dependența",
+        paragraphs: [
+          "Jocul activează recompense rapide și incertitudine. La persoane vulnerabile, poate deveni o modalitate de a gestiona stresul, plictiseala sau durerea. Toleranța și pierderea controlului apar treptat.",
+        ],
+      },
+      {
+        heading: "Semne",
+        paragraphs: [
+          "Minciuna despre bani, jocuri ascunse, datorii, împrumuturi, vânzarea de bunuri, iritabilitate la întrerupere și încercări repetate de oprire sunt semnale importante.",
+        ],
+        bullets: [
+          "joci mai mult decât intenționezi;",
+          "încerci să recuperezi pierderile prin joc;",
+          "ascunzi activitatea;",
+          "apar probleme financiare și relaționale;",
+          "te simți fără speranță după pierderi.",
+        ],
+      },
+      {
+        heading: "Cum ajută terapia",
+        paragraphs: [
+          "Intervenția poate include evaluare, consiliere, terapie cognitiv-comportamentală, managementul impulsurilor și sprijin pentru familie. Uneori este nevoie și de sprijin financiar sau juridic.",
+          "Rușinea împiedică cererea de ajutor. Un specialist nu judecă; ajută la construirea unui plan.",
+        ],
+      },
+    ],
+    whenToSeek: [
+      "ai încercat să te oprești și nu ai reușit;",
+      "jocul afectează banii, munca sau relațiile;",
+      "ascunzi datorii sau pierderi;",
+      "apare iritabilitate puternică la oprire;",
+      "există gânduri de autoagresiune.",
+    ],
+    faq: [
+      {
+        question: "Dependența de jocuri se poate trata?",
+        answer:
+          "Da, prin intervenție specializată. Recăderile sunt posibile, dar pot fi gestionate în terapie.",
+      },
+      {
+        question: "Trebuie să spun familiei?",
+        answer:
+          "Nu ești obligat să spui tot imediat, dar sprijinul poate ajuta. Un specialist te poate ajuta să pregătești discuția.",
+      },
+      {
+        question: "Când este urgență?",
+        answer:
+          "Dacă există gânduri de suicid, datorii care pun în pericol siguranța sau risc de agresiune, cere ajutor imediat.",
+      },
+    ],
+    relatedGuide: { href: "/probleme/dependente", label: "Ghid general despre dependențe" },
+  },
 ];
 
 export function getTopic(slug: string): Topic | null {

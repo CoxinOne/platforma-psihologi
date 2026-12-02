@@ -32,6 +32,7 @@ export function SiteFooter() {
             <li><Link className="hover:text-brand" href="/psihologi">Psihologi</Link></li>
             <li><Link className="hover:text-brand" href="/psihologi/online">Psihologi online</Link></li>
             <li><Link className="hover:text-brand" href="/cauta">Căutare</Link></li>
+            <li><Link className="hover:text-brand" href="/probleme">Probleme</Link></li>
             <li><Link className="hover:text-brand" href="/specializari">Specializări</Link></li>
             <li><Link className="hover:text-brand" href="/cabinete">Cabinete</Link></li>
             <li><Link className="hover:text-brand" href="/resurse">Resurse</Link></li>
@@ -42,6 +43,8 @@ export function SiteFooter() {
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand">Platformă</p>
           <ul className="mt-3 space-y-2 text-sm text-muted">
             <li><Link className="hover:text-brand" href="/despre">Despre</Link></li>
+            <li><Link className="hover:text-brand" href="/despre/redactie">Redacție</Link></li>
+            <li><Link className="hover:text-brand" href="/politica-editoriala">Politica editorială</Link></li>
             <li><Link className="hover:text-brand" href="/contact">Contact</Link></li>
             <li><Link className="hover:text-brand" href="/inregistrare">Cont nou</Link></li>
             <li><Link className="hover:text-brand" href="/autentificare">Autentificare</Link></li>

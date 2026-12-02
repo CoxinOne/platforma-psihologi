@@ -334,7 +334,7 @@ export default async function HomePage() {
           description="Ghiduri clare despre ce se întâmplă, când merită să ceri ajutor și cum poate ajuta terapia."
         />
         <div className="mt-8 grid gap-5 md:grid-cols-3">
-          {TOPICS.map((topic) => (
+          {TOPICS.slice(0, 6).map((topic) => (
             <Card key={topic.slug} className="flex h-full flex-col">
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand">
                 {topic.eyebrow}

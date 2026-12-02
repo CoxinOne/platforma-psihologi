@@ -2,6 +2,7 @@ import "server-only";
 import { listPublicPsychologists, listSpecialties } from "@/lib/data/public";
 import { getCitySpecialtyCombos, getDirectoryCities } from "@/lib/directory";
 import { TOPICS } from "@/lib/topics";
+import { GUIDES } from "@/lib/guides";
 import { publicEnv } from "@/lib/public-env";
 import type { PublicPsychologist } from "@/lib/types";
 
@@ -106,6 +107,8 @@ const GUIDE_PATHS = [
   "/resurse/terapie-de-cuplu",
   "/resurse/cand-mergi-la-psiholog",
   "/resurse/de-la-co-reglare-la-autoreglare",
+  "/resurse/ghiduri",
+  ...GUIDES.map((guide) => `/resurse/ghiduri/${guide.slug}`),
   "/probleme",
   ...TOPICS.map((topic) => `/probleme/${topic.slug}`),
 ];
@@ -118,6 +121,9 @@ const STATIC_PATHS = [
   "/cabinete",
   "/intrebari-frecvente",
   "/despre",
+  "/despre/redactie",
+  "/politica-editoriala",
+  "/probleme",
   "/contact",
   "/confidentialitate",
   "/termeni",

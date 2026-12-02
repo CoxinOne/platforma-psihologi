@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, ChevronDown, MapPin, ShieldCheck } from "lucide-react";
 import { listPublicPsychologists } from "@/lib/data/public";
 import { getTopic, TOPICS } from "@/lib/topics";
+import { slugify } from "@/lib/utils";
 import { absoluteUrl, pageOpenGraph } from "@/lib/seo";
 import { publicEnv } from "@/lib/public-env";
 import { JsonLd } from "@/components/json-ld";
@@ -50,6 +51,25 @@ export default async function TopicPage({ params }: { params: TopicParams }) {
       topic.specialtySlugs.some((specialty) => psychologist.specialty_slugs.includes(specialty)),
     )
     .sort((a, b) => a.display_name.localeCompare(b.display_name, "ro"));
+
+  const cityLinks = Array.from(
+    new Map(
+      psychologists.flatMap((psychologist) =>
+        psychologist.cabinets.flatMap((cabinet) =>
+          topic.specialtySlugs
+            .filter((specialty) => psychologist.specialty_slugs.includes(specialty))
+            .map((specialty) => [
+              `${slugify(cabinet.city)}-${specialty}`,
+              {
+                city: cabinet.city,
+                citySlug: slugify(cabinet.city),
+                specialty,
+              },
+            ] as const),
+        ),
+      ),
+    ).values(),
+  ).slice(0, 8);
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
@@ -169,7 +189,11 @@ export default async function TopicPage({ params }: { params: TopicParams }) {
             <p className="rounded-xl border border-line bg-surface p-4 text-xs leading-relaxed text-muted">
               <strong className="text-ink">Important:</strong> acest ghid are scop educativ și nu
               înlocuiește evaluarea, diagnosticul sau tratamentul oferit de un specialist. Pentru
-              situații de urgență, apelați 112. Platforma nu oferă servicii de urgență.
+              situații de urgență, apelați 112. Platforma nu oferă servicii de urgență. Citește{" "}
+              <Link href="/politica-editoriala" className="font-semibold text-brand underline underline-offset-4">
+                politica editorială
+              </Link>
+              .
             </p>
           </div>
         </article>
@@ -190,6 +214,31 @@ export default async function TopicPage({ params }: { params: TopicParams }) {
             </Link>
             <Link href="/cauta" className={buttonClasses("secondary", "sm", "mt-2 w-full")}>
               Caută după filtre
+            </Link>
+          </Card>
+
+          <Card className="p-5">
+            <h2 className="text-lg font-semibold text-ink">Psihologi pe orașe</h2>
+            {cityLinks.length > 0 ? (
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {cityLinks.map((item) => (
+                  <li key={`${item.citySlug}-${item.specialty}`}>
+                    <Link
+                      href={`/psihologi/oras/${item.citySlug}/${item.specialty}`}
+                      className="inline-flex rounded-full border border-line bg-surface px-3 py-1.5 text-xs font-medium text-brand-strong hover:border-brand hover:text-brand"
+                    >
+                      {topic.shortTitle} în {item.city}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                Momentan nu există profiluri publice cu această specializare în orașele listate.
+              </p>
+            )}
+            <Link href="/psihologi" className={buttonClasses("secondary", "sm", "mt-4 w-full")}>
+              Toți psihologii
             </Link>
           </Card>
 

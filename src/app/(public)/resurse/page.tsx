@@ -5,6 +5,7 @@ import { publicEnv } from "@/lib/public-env";
 import { JsonLd } from "@/components/json-ld";
 import { Card, PageHeader } from "@/components/ui";
 import { TOPICS } from "@/lib/topics";
+import { GUIDES } from "@/lib/guides";
 
 export const metadata: Metadata = {
   title: "Resurse pentru alegerea unui psiholog — ghiduri practice",
@@ -121,6 +122,35 @@ export default function ResourcesPage() {
           </Card>
         ))}
       </div>
+
+      <section className="mt-10" aria-labelledby="ghiduri-practice">
+        <h2 id="ghiduri-practice" className="text-2xl font-semibold text-ink">Ghiduri practice</h2>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">
+          Primele întrebări despre terapie: ce se întâmplă la prima ședință, confidențialitate,
+          diferența dintre specialiști și terapia online.
+        </p>
+        <div className="mt-5 grid gap-4 md:grid-cols-2">
+          {GUIDES.map((guide) => (
+            <Card key={guide.slug} className="flex h-full flex-col p-5">
+              <h3 className="text-lg font-semibold text-ink">
+                <Link href={`/resurse/ghiduri/${guide.slug}`} className="hover:text-brand">
+                  {guide.shortTitle}
+                </Link>
+              </h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{guide.description}</p>
+              <Link
+                href={`/resurse/ghiduri/${guide.slug}`}
+                className="mt-3 text-sm font-semibold text-brand underline underline-offset-4"
+              >
+                Citește ghidul
+              </Link>
+            </Card>
+          ))}
+        </div>
+        <Link href="/resurse/ghiduri" className="mt-5 inline-block text-sm font-semibold text-brand underline underline-offset-4">
+          Toate ghidurile practice
+        </Link>
+      </section>
 
       <section className="mt-10" aria-labelledby="probleme-frecvente">
         <h2 id="probleme-frecvente" className="text-2xl font-semibold text-ink">
