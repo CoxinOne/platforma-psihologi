@@ -17,7 +17,11 @@ export function getDirectoryCities(psychologists: PublicPsychologist[]): Directo
   const bySlug = new Map<string, DirectoryCity>();
 
   for (const psychologist of psychologists) {
-    for (const cityName of psychologist.cabinet_cities) {
+    const cityNames = new Set([
+      ...psychologist.cabinet_cities,
+      ...psychologist.service_cities,
+    ]);
+    for (const cityName of cityNames) {
       const slug = slugify(cityName);
       if (!slug) continue;
       const existing = bySlug.get(slug);

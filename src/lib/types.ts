@@ -108,6 +108,7 @@ export interface PublicPsychologist {
   specialty_slugs: string[];
   cabinets: CabinetSummary[];
   cabinet_cities: string[];
+  service_cities: string[];
 }
 
 export interface PsychologistProfile {

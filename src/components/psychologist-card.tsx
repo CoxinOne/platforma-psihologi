@@ -79,6 +79,14 @@ export function PsychologistCard({ psychologist }: { psychologist: PublicPsychol
             <MapPin className="h-3.5 w-3.5 text-brand" aria-hidden="true" />
             {city ?? "Online"}
           </dd>
+          {psychologist.service_cities
+            .filter((serviceCity) => !psychologist.cabinet_cities.includes(serviceCity))
+            .slice(0, 2)
+            .map((serviceCity) => (
+              <p key={serviceCity} className="mt-0.5 text-xs font-medium text-brand-strong">
+                Servicii și în {serviceCity}
+              </p>
+            ))}
         </div>
         <div>
           <dt className="text-xs text-muted">Ședință</dt>

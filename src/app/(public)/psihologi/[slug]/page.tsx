@@ -217,6 +217,17 @@ export default async function PsychologistProfilePage({
                       {psychologist.cabinet_cities.join(", ")}
                     </li>
                   ) : null}
+                  {psychologist.service_cities
+                    .filter((city) => !psychologist.cabinet_cities.includes(city))
+                    .map((city) => (
+                      <li
+                        key={city}
+                        className="inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-3 py-1 text-brand-strong"
+                      >
+                        <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+                        Servicii în {city}
+                      </li>
+                    ))}
                 </ul>
 
                 <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-line pt-4 text-sm">
