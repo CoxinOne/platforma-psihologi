@@ -14,7 +14,7 @@
  */
 
 import { createCipheriv, randomBytes, scryptSync } from "node:crypto";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, stat, unlink, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createClient } from "@supabase/supabase-js";
@@ -167,3 +167,13 @@ await writeFile(outFile, JSON.stringify(envelope), { mode: 0o600 });
 console.log(`Backup criptat: ${outFile}`);
 console.log(`Tabele: ${TABLES.length}; utilizatori auth: ${authUsers.length}; fișiere avatars: ${avatarFiles.length}`);
 console.log("Copiază fișierul într-un loc separat și păstrează BACKUP_ENCRYPTION_KEY.");
+
+// Păstrează 90 de zile de backupuri locale; restul sunt eliminate.
+const retentionDays = Number(process.env.BACKUP_RETENTION_DAYS ?? "90");
+const cutoff = Date.now() - retentionDays * 24 * 60 * 60 * 1000;
+for (const name of await readdir(outDir)) {
+  if (!name.endsWith(".json.enc")) continue;
+  const file = join(outDir, name);
+  const info = await stat(file);
+  if (info.mtimeMs < cutoff) await unlink(file);
+}

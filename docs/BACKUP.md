@@ -31,6 +31,10 @@ Comanda verifică integritatea și afișează doar numărul de rânduri, nu con�
 
 Rulează scriptul săptămânal (de exemplu, duminică la 03:00) din Task Scheduler. Calculatorul trebuie să fie pornit.
 
+Pe calculatorul curent există deja taskul **„Platforma Psihologi - backup criptat”**, programat duminică la 03:00. Rulează prin `scripts/run-backup.cmd` și scrie în `backups/backup.log`.
+
+Se păstrează 90 de zile de backupuri locale.
+
 ## Limitări
 
 - nu este backup nativ Supabase;
