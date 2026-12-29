@@ -1,4 +1,4 @@
-﻿# dependenÈ›e
+# dependenÈ›e
 /node_modules
 /.pnp
 .pnp.*
@@ -46,3 +46,6 @@ supabase/.env
 
 # artefacte locale de lucru (fotografii, conturi temporare)
 /tmp/
+
+# backupuri locale criptate; nu se urcă niciodată în Git
+/backups/
