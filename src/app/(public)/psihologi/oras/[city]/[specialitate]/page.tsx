@@ -16,6 +16,16 @@ import { buttonClasses, Card, EmptyState, PageHeader } from "@/components/ui";
 
 type ComboParams = Promise<{ city: string; specialitate: string }>;
 
+const SPECIALTY_TITLES: Record<string, string> = {
+  "psihologie-copil-adolescent": "Psiholog pentru copii și adolescenți",
+  "consiliere-cuplu": "Terapie de cuplu",
+  "psihoterapie-de-familie": "Psihoterapie de familie",
+  "psihoterapie-sistemica": "Psihoterapie sistemică",
+  "anxietate": "Psiholog pentru anxietate",
+  "depresie": "Psiholog pentru depresie",
+  "evaluare-psihologica": "Evaluare psihologică",
+};
+
 async function getCombo(citySlug: string, specialtySlug: string) {
   const psychologists = await listPublicPsychologists();
   const city = getDirectoryCities(psychologists).find((item) => item.slug === citySlug) ?? null;
@@ -32,7 +42,8 @@ export async function generateMetadata({ params }: { params: ComboParams }): Pro
   const { city, specialty, matching } = await getCombo(citySlug, specialitate);
   if (!city || !specialty || matching.length === 0) return { title: "Pagină inexistentă" };
 
-  const title = `Psihologi în ${city.name} — ${specialty.name} — profiluri verificate`;
+  const specialtyTitle = SPECIALTY_TITLES[specialty.slug] ?? specialty.name;
+  const title = `${specialtyTitle} în ${city.name} — profiluri verificate`;
   const description = `Psihologi cu profil public în ${city.name} pentru ${specialty.name.toLowerCase()}. Vezi experiența, modalitățile de consultație și trimite un mesaj privat.`;
   const path = `/psihologi/oras/${city.slug}/${specialty.slug}`;
 
@@ -53,6 +64,7 @@ export default async function CitySpecialtyPage({ params }: { params: ComboParam
   const pageUrl = absoluteUrl(`/psihologi/oras/${city.slug}/${specialty.slug}`);
   const cityPath = `/psihologi/oras/${city.slug}`;
   const specialtyPath = `/specializari/${specialty.slug}`;
+  const specialtyTitle = SPECIALTY_TITLES[specialty.slug] ?? specialty.name;
   const otherSpecialties = getSpecialtiesInCity(city).filter((item) => item.slug !== specialty.slug);
   const otherCities = getCitiesForSpecialty(psychologists, specialty.slug).filter(
     (item) => item.slug !== city.slug,
@@ -127,7 +139,7 @@ export default async function CitySpecialtyPage({ params }: { params: ComboParam
 
       <PageHeader
         eyebrow={`Psihologi în ${city.name}`}
-        title={`Psihologi în ${city.name} — ${specialty.name}`}
+        title={`${specialtyTitle} în ${city.name}`}
         description={`Profiluri profesionale aprobate pentru ${specialty.name.toLowerCase()} în ${city.name}. Datele sunt verificate înainte de publicare, iar tariful se discută direct cu psihologul.`}
         action={
           <Link

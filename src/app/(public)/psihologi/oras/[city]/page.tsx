@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: { params: CityParams }): Prom
   if (!city) return { title: "Oraș inexistent" };
 
   const path = `/psihologi/oras/${city.slug}`;
-  const title = `Psihologi în ${city.name} — profiluri profesionale verificate`;
-  const description = `Psihologi cu profil public în ${city.name}: specializări, experiență, cabinete și consultații online. Datele profesionale sunt verificate înainte de publicare.`;
+  const title = `Psiholog ${city.name} — psihoterapeut și cabinet`;
+  const description = `Psiholog și psihoterapeut în ${city.name}: cabinete, psihologi pentru copii, terapie de cuplu și consultații online. Profiluri profesionale verificate.`;
 
   return {
     title,
@@ -89,6 +89,36 @@ export default async function CityPsychologistsPage({ params }: { params: CityPa
                 { "@type": "ListItem", position: 3, name: `Psihologi în ${city.name}`, item: pageUrl },
               ],
             },
+            {
+              "@type": "FAQPage",
+              "@id": `${pageUrl}#faq`,
+              mainEntity: [
+                {
+                  "@type": "Question",
+                  name: `Cum găsesc un psihoterapeut în ${city.name}?`,
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: `Compară specializarea, experiența și modalitatea de lucru (cabinet sau online), apoi trimite un mesaj privat psihologului.`,
+                  },
+                },
+                {
+                  "@type": "Question",
+                  name: `Există cabinete psihologice în ${city.name}?`,
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: `Da. Lista include psihologi care lucrează la cabinet în ${city.name} sau oferă consultații online.`,
+                  },
+                },
+                {
+                  "@type": "Question",
+                  name: `Pot face ședințe online cu un psiholog din ${city.name}?`,
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: `Da, în funcție de disponibilitatea psihologului și de tipul solicitării.`,
+                  },
+                },
+              ],
+            },
           ],
         }}
       />
@@ -109,8 +139,8 @@ export default async function CityPsychologistsPage({ params }: { params: CityPa
 
       <PageHeader
         eyebrow="Psihologi pe oraș"
-        title={`Psihologi în ${city.name}`}
-        description={`Profiluri profesionale publice pentru psihologi care lucrează în ${city.name}, la cabinet sau online. Datele profesionale sunt verificate înainte de publicare.`}
+        title={`Psiholog în ${city.name}`}
+        description={`Psihologi și psihoterapeuți care lucrează în ${city.name}: psihologie pentru copii și adolescenți, terapie de cuplu, anxietate, depresie și consultații online.`}
         action={
           <Link
             href={`/cauta?oras=${encodeURIComponent(city.name)}`}
@@ -158,6 +188,48 @@ export default async function CityPsychologistsPage({ params }: { params: CityPa
         </section>
       ) : null}
 
+      <section
+        aria-labelledby="servicii-oras"
+        className="mt-12 rounded-[var(--radius-card)] border border-line bg-sand/40 p-6 sm:p-8"
+      >
+        <h2 id="servicii-oras" className="text-2xl font-semibold text-ink">
+          Psihoterapeut și cabinet psihologic în {city.name}
+        </h2>
+        <div className="mt-3 grid gap-4 text-sm leading-relaxed text-muted md:grid-cols-2">
+          <p>
+            Cauți un <strong className="text-ink">psiholog în {city.name}</strong> sau un{" "}
+            <strong className="text-ink">psihoterapeut în {city.name}</strong>? Pe pagină găsești
+            profiluri verificate, cu specializări pentru copii, adolescenți și adulți.
+          </p>
+          <p>
+            Poți alege un <strong className="text-ink">cabinet psihologic în {city.name}</strong>,
+            un psiholog care oferă ședințe online sau un specialist pentru{" "}
+            <strong className="text-ink">terapie de cuplu</strong> și{" "}
+            <strong className="text-ink">psiholog copii</strong>.
+          </p>
+        </div>
+        <div className="mt-5 flex flex-wrap gap-2">
+          <Link
+            href={`${cityPath}/psihologie-copil-adolescent`}
+            className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-brand-strong hover:border-brand"
+          >
+            Psiholog copii în {city.name}
+          </Link>
+          <Link
+            href={`${cityPath}/consiliere-cuplu`}
+            className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-brand-strong hover:border-brand"
+          >
+            Terapie de cuplu în {city.name}
+          </Link>
+          <Link
+            href={`${cityPath}/psihoterapie-de-familie`}
+            className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-brand-strong hover:border-brand"
+          >
+            Psihoterapie de familie în {city.name}
+          </Link>
+        </div>
+      </section>
+
       <section className="mt-12 grid gap-6 rounded-[var(--radius-card)] border border-line bg-surface p-6 sm:p-8 lg:grid-cols-2">
         <div>
           <h2 className="text-2xl font-semibold text-ink">Cum alegi un psiholog în {city.name}</h2>
@@ -193,6 +265,40 @@ export default async function CityPsychologistsPage({ params }: { params: CityPa
           <Link href="/cabinete" className={buttonClasses("secondary")}>
             Vezi cabinetele din România
           </Link>
+        </div>
+      </section>
+
+      <section aria-labelledby="intrebari-oras" className="mt-10">
+        <h2 id="intrebari-oras" className="text-2xl font-semibold text-ink">
+          Întrebări frecvente despre psihologi în {city.name}
+        </h2>
+        <div className="mt-4 space-y-3">
+          <details className="rounded-xl border border-line bg-surface p-4">
+            <summary className="cursor-pointer text-sm font-semibold text-ink">
+              Cum găsesc un psihoterapeut în {city.name}?
+            </summary>
+            <p className="mt-2 text-sm leading-relaxed text-muted">
+              Compară specializarea, experiența și modalitatea de lucru (cabinet sau online), apoi
+              trimite un mesaj privat psihologului.
+            </p>
+          </details>
+          <details className="rounded-xl border border-line bg-surface p-4">
+            <summary className="cursor-pointer text-sm font-semibold text-ink">
+              Există cabinete psihologice în {city.name}?
+            </summary>
+            <p className="mt-2 text-sm leading-relaxed text-muted">
+              Da. Lista include psihologi care lucrează la cabinet în {city.name} sau oferă
+              consultații online.
+            </p>
+          </details>
+          <details className="rounded-xl border border-line bg-surface p-4">
+            <summary className="cursor-pointer text-sm font-semibold text-ink">
+              Pot face ședințe online cu un psiholog din {city.name}?
+            </summary>
+            <p className="mt-2 text-sm leading-relaxed text-muted">
+              Da, în funcție de disponibilitatea psihologului și de tipul solicitării.
+            </p>
+          </details>
         </div>
       </section>
 
